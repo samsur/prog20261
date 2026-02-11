@@ -167,4 +167,3 @@ This is the foundation of every React application!
 
 After running `npm run dev`, your development server will start and you can access your React application in the browser (typically at `http://localhost:5173`).
 
-Happy coding!

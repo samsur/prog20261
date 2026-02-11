@@ -481,7 +481,6 @@ h1 {
 
 ---
 
-# Congratulations!
 
 You now have a fully functional todo app! Let's review what we built:
 
